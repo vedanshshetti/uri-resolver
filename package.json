@@ -1,0 +1,25 @@
+{
+	"dependencies": {
+		"typescript": "^7.0.2"
+	},
+	"name": "@typescript-utils/uri-resolver",
+	"version": "1.0.0",
+	"description": "A TypeScript-first resolver utility letting you resolve URIs for localhost, your own APIs as well as popular public APIs.",
+	"main": "index.js",
+	"devDependencies": {},
+	"scripts": {
+		"test": "echo \"Error: no test specified\" && exit 1"
+	},
+	"repository": {
+		"type": "git",
+		"url": "git+https://github.com/vedanshshetti/uri-resolver.git"
+	},
+	"keywords": [],
+	"author": "",
+	"license": "Apache-2.0",
+	"type": "module",
+	"bugs": {
+		"url": "https://github.com/vedanshshetti/uri-resolver/issues"
+	},
+	"homepage": "https://github.com/vedanshshetti/uri-resolver#readme"
+}

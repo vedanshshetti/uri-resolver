@@ -1,0 +1,1 @@
+export const exists: <T = unknown>(val: T) => val is NonNullable<T> = <T = unknown>(val: T): val is NonNullable<T> => val != null;
